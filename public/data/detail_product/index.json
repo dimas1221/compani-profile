@@ -1,9 +1,7 @@
 [
   {
-    "id": "0422d831-6142-4f45-8a7f-bd15dce50c32",
-    "product_id": "adc2f2a6-7155-49c4-bb57-b67597833c44",
-    "introduction_en": "The Intelligent Security Tray Return System (Standard) offers a balanced solution for mainstream inspection lanes-delivering core automation across identity verification, X-ray scanning, tray handling, sorting, and backend data integration. With a modular architecture and fast deployment capability, it fits seamlessly into airport and border control environments where efficiency, reliability, and scalability are key.",
     "introduction_id": "Sistem Pengembalian Baki Keamanan Cerdas (Standar) menawarkan solusi seimbang untuk jalur inspeksi umum—menyediakan otomatisasi inti di seluruh proses verifikasi identitas, pemindaian sinar-X, penanganan baki, penyortiran, dan integrasi data backend. Dengan arsitektur modular dan kemampuan penerapan yang cepat, sistem ini sangat cocok dengan lingkungan kontrol bandara dan perbatasan yang mengutamakan efisiensi, keandalan, dan skalabilitas.",
+    "product_id": "adc2f2a6-7155-49c4-bb57-b67597833c44",
     "features_en": [
       "Covers the full inspection workflow",
       "from check-in to tray return",
@@ -12,60 +10,8 @@
       "Compact and modular-easy to deploy across multiple lanes",
       "Supports live status monitoring and remote fault alerts"
     ],
-    "features_id": [
-      "Mencakup seluruh alur kerja inspeksi",
-      "mulai dari check-in hingga pengembalian baki",
-      "Mengotomatiskan sirkulasi baki dengan penyortiran bawaan dan deteksi baki kosong",
-      "Mengintegrasikan tinjauan gambar dan data inspeksi ke dalam sistem backend",
-      "Ringkas dan modular—mudah diterapkan di berbagai jalur",
-      "Mendukung pemantauan status langsung dan peringatan kesalahan jarak jauh"
-    ],
-    "parameter_en": [
-      {
-        "label": "Power Supply  ",
-        "value": "AC 380V±10%"
-      },
-      {
-        "label": "Rated Power  ",
-        "value": "5Kw"
-      },
-      {
-        "label": "Operational Noise Level  ",
-        "value": "≤65dB"
-      },
-      {
-        "label": "Operating Temperature  ",
-        "value": "-10°C~+50°C"
-      },
-      {
-        "label": "Operating Humidity  ",
-        "value": "10%~90%RH, Non-condensing"
-      },
-      {
-        "label": "Image Processing Latency  ",
-        "value": "50~300ms/image"
-      },
-      {
-        "label": "Passenger ID and Baggage Matching Accuracy",
-        "value": "  ≥ 99.9%"
-      },
-      {
-        "label": "Tray Transfer Speed  ",
-        "value": "0.22 m/s"
-      },
-      {
-        "label": "System Response Time  ",
-        "value": "≤ 3s (interface load or command execution)"
-      },
-      {
-        "label": "Dimensions ",
-        "value": " 14,745mm*2,780mm*2,200mm"
-      },
-      {
-        "label": "Passenger Throughput Rate ",
-        "value": " ≥ 600 trays/hour"
-      }
-    ],
+    "description_en": "The Intelligent Security Tray Return System (Standard) offers a balanced solution for mainstream inspection lanes-delivering core automation across identity verification, X-ray scanning, tray handling, sorting, and backend data integration. With a modular architecture and fast deployment capability, it fits seamlessly into airport and border control environments where efficiency, reliability, and scalability are key.",
+    "introduction_en": "The Intelligent Security Tray Return System (Standard) offers a balanced solution for mainstream inspection lanes-delivering core automation across identity verification, X-ray scanning, tray handling, sorting, and backend data integration. With a modular architecture and fast deployment capability, it fits seamlessly into airport and border control environments where efficiency, reliability, and scalability are key.",
     "parameter_id": [
       {
         "label": "Catu Daya  ",
@@ -110,6 +56,62 @@
       {
         "label": "Tingkat Throughput Penumpang ",
         "value": " ≥ 600 baki/jam"
+      }
+    ],
+    "id": "0422d831-6142-4f45-8a7f-bd15dce50c32",
+    "features_id": [
+      "Mencakup seluruh alur kerja inspeksi",
+      "mulai dari check-in hingga pengembalian baki",
+      "Mengotomatiskan sirkulasi baki dengan penyortiran bawaan dan deteksi baki kosong",
+      "Mengintegrasikan tinjauan gambar dan data inspeksi ke dalam sistem backend",
+      "Ringkas dan modular—mudah diterapkan di berbagai jalur",
+      "Mendukung pemantauan status langsung dan peringatan kesalahan jarak jauh"
+    ],
+    "description_id": "Sistem Pengembalian Baki Keamanan Cerdas (Standar) menawarkan solusi seimbang untuk jalur inspeksi umum—menyediakan otomatisasi inti di seluruh proses verifikasi identitas, pemindaian sinar-X, penanganan baki, penyortiran, dan integrasi data backend. Dengan arsitektur modular dan kemampuan penerapan yang cepat, sistem ini sangat cocok dengan lingkungan kontrol bandara dan perbatasan yang mengutamakan efisiensi, keandalan, dan skalabilitas.",
+    "parameter_en": [
+      {
+        "label": "Power Supply  ",
+        "value": "AC 380V±10%"
+      },
+      {
+        "label": "Rated Power  ",
+        "value": "5Kw"
+      },
+      {
+        "label": "Operational Noise Level  ",
+        "value": "≤65dB"
+      },
+      {
+        "label": "Operating Temperature  ",
+        "value": "-10°C~+50°C"
+      },
+      {
+        "label": "Operating Humidity  ",
+        "value": "10%~90%RH, Non-condensing"
+      },
+      {
+        "label": "Image Processing Latency  ",
+        "value": "50~300ms/image"
+      },
+      {
+        "label": "Passenger ID and Baggage Matching Accuracy",
+        "value": "  ≥ 99.9%"
+      },
+      {
+        "label": "Tray Transfer Speed  ",
+        "value": "0.22 m/s"
+      },
+      {
+        "label": "System Response Time  ",
+        "value": "≤ 3s (interface load or command execution)"
+      },
+      {
+        "label": "Dimensions ",
+        "value": " 14,745mm*2,780mm*2,200mm"
+      },
+      {
+        "label": "Passenger Throughput Rate ",
+        "value": " ≥ 600 trays/hour"
       }
     ]
   },
@@ -686,6 +688,26 @@
       "Bantuan Suara & Panduan Cerdas",
       "Pemantauan Visual & Integrasi Platform",
       "Keamanan Terpadu & Respons Darurat"
+    ]
+  },
+  {
+    "id": "150b2937-0c28-4c5c-8d86-64b829add90c",
+    "product_id": "da99ce22-934d-4900-9d48-f9a4cd0d8a64",
+    "introduction_en": "Operational Safety Monitoring Algorithms leverage advanced computer vision and deep learning technologies, designed specifically to safeguard personnel in high-risk work environments. These algorithms provide real-time monitoring and automatic recognition of worker behaviors and protective gear, ensuring compliance with safety regulations and promptly identifying potential hazards. Widely used in construction, mining, and industrial sectors, they significantly reduce the risk of safety incidents and enhance on-site safety management efficiency.",
+    "description_en": "Operational Safety Monitoring Algorithms leverage advanced computer vision and deep learning technologies, designed specifically to safeguard personnel in high-risk work environments. These algorithms provide real-time monitoring and automatic recognition of worker behaviors and protective gear, ensuring compliance with safety regulations and promptly identifying potential hazards. Widely used in construction, mining, and industrial sectors, they significantly reduce the risk of safety incidents and enhance on-site safety management efficiency.",
+    "introduction_id": "Algoritma Pemantauan Keselamatan Operasional memanfaatkan visi komputer canggih dan teknologi pembelajaran mendalam, yang dirancang khusus untuk melindungi personel di lingkungan kerja berisiko tinggi. Algoritma ini menyediakan pemantauan waktu nyata dan pengenalan otomatis perilaku pekerja dan alat pelindung diri, memastikan kepatuhan terhadap peraturan keselamatan dan mengidentifikasi potensi bahaya dengan cepat. Banyak digunakan di sektor konstruksi, pertambangan, dan industri, algoritma ini secara signifikan mengurangi risiko insiden keselamatan dan meningkatkan efisiensi manajemen keselamatan di lokasi.",
+    "description_id": "Algoritma Pemantauan Keselamatan Operasional memanfaatkan visi komputer canggih dan teknologi pembelajaran mendalam, yang dirancang khusus untuk melindungi personel di lingkungan kerja berisiko tinggi. Algoritma ini menyediakan pemantauan waktu nyata dan pengenalan otomatis perilaku pekerja dan alat pelindung diri, memastikan kepatuhan terhadap peraturan keselamatan dan mengidentifikasi potensi bahaya dengan cepat. Banyak digunakan di sektor konstruksi, pertambangan, dan industri, algoritma ini secara signifikan mengurangi risiko insiden keselamatan dan meningkatkan efisiensi manajemen keselamatan di lokasi.",
+    "features_en": [
+      "Comprehensive Safety Monitoring",
+      "Intelligent Detection and Alerting",
+      "Multi-Dimensional Safety Assurance",
+      "Efficient Risk Management"
+    ],
+    "features_id": [
+      "Pemantauan Keselamatan Komprehensif",
+      "Deteksi dan Peringatan Cerdas",
+      "Jaminan Keselamatan Multidimensi",
+      "Manajemen Risiko yang Efisien"
     ]
   },
   {
@@ -2729,6 +2751,73 @@
     ]
   },
   {
+    "introduction_id": "Server Al Video Analytics dari Maxvision menyediakan layanan melalui dua pendekatan inti: antarmuka pengambilan gambar yang intuitif dan API algoritma yang komprehensif.\nAntarmuka pengambilan gambar menawarkan pengalaman yang ramah pengguna yang dirancang untuk tugas-tugas penting seperti deteksi objek, ekstraksi fitur, dan perbandingan target. Sementara itu, API algoritma menyediakan beragam kemampuan canggih, termasuk deteksi objek, pengenalan atribut, ekstraksi fitur, pengarsipan gambar, serta pencocokan 1:1 dan 1:N yang memastikan akurasi algoritmik tinggi sekaligus mendukung tuntutan konkurensi tinggi.\nDibangun di atas arsitektur layanan mikro dan terdistribusi, server ini sangat skalabel—mendukung penerapan mandiri maupun penerapan terdistribusi skala besar. Arsitektur ini memaksimalkan efisiensi komputasi, memungkinkan analisis data gambar bervolume tinggi yang cepat, akurat, dan stabil dari ribuan aliran pengawasan. Server ini sangat cocok untuk digunakan di kawasan bisnis, kompleks ritel, bandara, pos pemeriksaan perbatasan, dan skenario lain yang membutuhkan pengenalan dan pencocokan gambar cerdas.",
+    "product_id": "f2d52d85-df75-4012-a59f-c4493f9e7dbd",
+    "features_en": [
+      "Compatible with Mainstream Hardware and Software",
+      "Multiple Al Acceleration Options",
+      "Broad Model Compatibility",
+      "High-Performance",
+      "High-Accuracy Algorithms",
+      "Flexible Deployment Modes"
+    ],
+    "description_en": "Maxvision's Al Video Analytics Server delivers services through two core approaches: an intuitive image retrieval interface and a comprehensive algorithm API.\nThe image retrieval interface offers a user-friendly experience designed for essential tasks such as object detection, feature extraction, and target comparison. Meanwhile, the algorithm API provides a broader range of advanced capabilities including object detection, attribute recognition, feature extraction, image archiving, as well as both 1:1 and 1:N matching ensuring high algorithmic accuracy while supporting high-concurrency demands.\nBuilt on a microservices and distributed architecture, the server is highly scalable-supporting both standalone deployment and large-scale distributed deployment. This architecture maximizes computational efficiency, enabling fast, accurate, and stable analysis of high-volume image data from thousands of surveillance streams. It is ideally suited for use in business parks, retail complexes, airports, border checkpoints, and other scenarios requiring intelligent image recognition and matching.",
+    "introduction_en": "Maxvision's Al Video Analytics Server delivers services through two core approaches: an intuitive image retrieval interface and a comprehensive algorithm API.\nThe image retrieval interface offers a user-friendly experience designed for essential tasks such as object detection, feature extraction, and target comparison. Meanwhile, the algorithm API provides a broader range of advanced capabilities including object detection, attribute recognition, feature extraction, image archiving, as well as both 1:1 and 1:N matching ensuring high algorithmic accuracy while supporting high-concurrency demands.\nBuilt on a microservices and distributed architecture, the server is highly scalable-supporting both standalone deployment and large-scale distributed deployment. This architecture maximizes computational efficiency, enabling fast, accurate, and stable analysis of high-volume image data from thousands of surveillance streams. It is ideally suited for use in business parks, retail complexes, airports, border checkpoints, and other scenarios requiring intelligent image recognition and matching.",
+    "parameter_id": [
+      {
+        "label": "Penyimpanan (eMMC)  ",
+        "value": "≥ 64 GB"
+      },
+      {
+        "label": "Memori Sistem  ",
+        "value": "≥ 48 GB"
+      },
+      {
+        "label": "Penyimpanan Kelas Perusahaan  ",
+        "value": "> 2 TB"
+      },
+      {
+        "label": "Catu Daya  ",
+        "value": "Modul daya internal dengan konfigurasi redundan 1+1"
+      },
+      {
+        "label": "Sistem Operasi  ",
+        "value": "Linux"
+      }
+    ],
+    "id": "6e1996ba-68ff-42aa-ab36-f0b2ab63d85d",
+    "features_id": [
+      "Kompatibel dengan Perangkat Keras dan Perangkat Lunak Utama",
+      "Berbagai Opsi Akselerasi AI",
+      "Kompatibilitas Model yang Luas",
+      "Algoritma Berkinerja Tinggi dan Akurasi Tinggi",
+      "Mode Penerapan yang Fleksibel"
+    ],
+    "description_id": "Server Al Video Analytics dari Maxvision menyediakan layanan melalui dua pendekatan inti: antarmuka pengambilan gambar yang intuitif dan API algoritma yang komprehensif.\nAntarmuka pengambilan gambar menawarkan pengalaman yang ramah pengguna yang dirancang untuk tugas-tugas penting seperti deteksi objek, ekstraksi fitur, dan perbandingan target. Sementara itu, API algoritma menyediakan beragam kemampuan canggih, termasuk deteksi objek, pengenalan atribut, ekstraksi fitur, pengarsipan gambar, serta pencocokan 1:1 dan 1:N yang memastikan akurasi algoritmik tinggi sekaligus mendukung tuntutan konkurensi tinggi.\nDibangun di atas arsitektur layanan mikro dan terdistribusi, server ini sangat skalabel—mendukung penerapan mandiri maupun penerapan terdistribusi skala besar. Arsitektur ini memaksimalkan efisiensi komputasi, memungkinkan analisis data gambar bervolume tinggi yang cepat, akurat, dan stabil dari ribuan aliran pengawasan. Server ini sangat cocok untuk digunakan di kawasan bisnis, kompleks ritel, bandara, pos pemeriksaan perbatasan, dan skenario lain yang membutuhkan pengenalan dan pencocokan gambar cerdas.",
+    "parameter_en": [
+      {
+        "label": "Storage (eMMC)  ",
+        "value": "≥ 64GB"
+      },
+      {
+        "label": "System Memory ",
+        "value": " ≥ 48GB"
+      },
+      {
+        "label": "Enterprise-grade Storage  ",
+        "value": "> 2TB"
+      },
+      {
+        "label": "Power Supply  ",
+        "value": "Built-in power module with 1+1 redundant configuration"
+      },
+      {
+        "label": "Operating System ",
+        "value": " Linux"
+      }
+    ]
+  },
+  {
     "introduction_id": "Sistem Pengawasan Bawah Kendaraan Tetap adalah sistem pemeriksaan keamanan kendaraan untuk akuisisi gambar, tampilan, pemantauan kondisi, dan alarm. Sistem ini secara efektif dapat mencegah orang, bom, senjata, bahan kimia, dan barang berbahaya bersembunyi di bawah mobil, dan banyak digunakan di pemerintahan, bandara, pelabuhan, militer, institusi, kedutaan besar, bank, hotel, dan tempat-tempat keamanan penting lainnya.",
     "product_id": "2a766286-4839-4be4-baf0-cde5281bdcde",
     "features_en": [
@@ -2947,6 +3036,98 @@
       {
         "label": "Ukuran Peralatan  ",
         "value": "218 mm*242 mm*370 mm"
+      }
+    ]
+  },
+  {
+    "introduction_id": "Robot Pembersih Cerdas Luar Ruangan dirancang untuk lingkungan semi-terbuka, menawarkan kemampuan menyapu yang sepenuhnya otonom. Dilengkapi dengan serangkaian sensor canggih, robot ini mengintegrasikan teknologi pemosisian visual berbasis LiDAR dan persepsi titik awan untuk memungkinkan pengemudian otonom, navigasi cerdas, dan penghindaran rintangan yang aman. Dirancang untuk permukaan luar ruangan yang kompleks dan bervariasi, robot ini memberikan kinerja pembersihan yang andal dengan daya tahan baterai yang lebih lama dan kontrol cerdas. Ideal untuk pembersihan tanpa awak dan pemeliharaan lingkungan di plaza, kampus, kawasan industri, area pemandangan, dan ruang luar ruangan berskala besar lainnya.",
+    "product_id": "a004ebc9-0591-4dcf-b234-274d626e361c",
+    "features_en": [
+      "Professional Sweeping",
+      "Powerful Cleaning Performance",
+      "High-Efficiency Cleaning",
+      "Extended Battery Life",
+      "Superior Obstacle-Crossing Capability",
+      "Enhanced Safety",
+      "Al-Powered Intelligence",
+      "Fully Autonomous Operation",
+      "Digitalized Operation & Maintenance",
+      "Multi-Terminal Scheduling"
+    ],
+    "description_en": "The Outdoor Intelligent Cleaning Robot is designed for semi-open environments, offering fully autonomous sweeping capabilities. Equipped with a suite of advanced sensors, it integrates LiDAR-based visual positioning and point cloud perception technologies to enable autonomous driving, smart navigation, and safe obstacle avoidance. Engineered for complex and variable outdoor surfaces, it delivers powerful cleaning performance with extended battery life and intelligent control. Ideal for unmanned cleaning and environmental maintenance in plazas, campuses, industrial parks, scenic areas, and other large-scale outdoor spaces.",
+    "introduction_en": "The Outdoor Intelligent Cleaning Robot is designed for semi-open environments, offering fully autonomous sweeping capabilities. Equipped with a suite of advanced sensors, it integrates LiDAR-based visual positioning and point cloud perception technologies to enable autonomous driving, smart navigation, and safe obstacle avoidance. Engineered for complex and variable outdoor surfaces, it delivers powerful cleaning performance with extended battery life and intelligent control. Ideal for unmanned cleaning and environmental maintenance in plazas, campuses, industrial parks, scenic areas, and other large-scale outdoor spaces.",
+    "parameter_id": [
+      {
+        "label": "Kapasitas Baterai  ",
+        "value": "48V 150Ah"
+      },
+      {
+        "label": "Efisiensi Pembersihan  ",
+        "value": "5500m³/jam"
+      },
+      {
+        "label": "Waktu Kerja Baterai  ",
+        "value": "4 jam"
+      },
+      {
+        "label": "Jangkauan Operasional ",
+        "value": " 20 km"
+      },
+      {
+        "label": "Kapasitas Tangki Air Kotor  ",
+        "value": "110 L"
+      },
+      {
+        "label": "Kapasitas Tangki Air Bersih  ",
+        "value": "50 L"
+      },
+      {
+        "label": "Lebar Pembersihan  ",
+        "value": "1400 mm"
+      }
+    ],
+    "id": "703ecd99-dbe1-4118-b80a-dce28d3de821",
+    "features_id": [
+      "Pembersihan Profesional",
+      "Performa Pembersihan yang Kuat",
+      "Pembersihan Efisiensi Tinggi",
+      "Daya Tahan Baterai Lebih Lama",
+      "Kemampuan Melewati Rintangan yang Unggul",
+      "Keamanan yang Ditingkatkan",
+      "Kecerdasan Berbasis AI",
+      "Operasi Sepenuhnya Otonom",
+      "Operasi & Perawatan Digital",
+      "Penjadwalan Multi-Terminal"
+    ],
+    "description_id": "Robot Pembersih Cerdas Luar Ruangan dirancang untuk lingkungan semi-terbuka, menawarkan kemampuan menyapu yang sepenuhnya otonom. Dilengkapi dengan serangkaian sensor canggih, robot ini mengintegrasikan teknologi pemosisian visual berbasis LiDAR dan persepsi titik awan untuk memungkinkan pengemudian otonom, navigasi cerdas, dan penghindaran rintangan yang aman. Dirancang untuk permukaan luar ruangan yang kompleks dan bervariasi, robot ini memberikan kinerja pembersihan yang andal dengan daya tahan baterai yang lebih lama dan kontrol cerdas. Ideal untuk pembersihan tanpa awak dan pemeliharaan lingkungan di plaza, kampus, kawasan industri, area pemandangan, dan ruang luar ruangan berskala besar lainnya.",
+    "parameter_en": [
+      {
+        "label": "Battery Capacity  ",
+        "value": "48V 150Ah"
+      },
+      {
+        "label": "Cleaning Efficiency ",
+        "value": " 5500m³/h"
+      },
+      {
+        "label": "Battery Runtime  ",
+        "value": "4h"
+      },
+      {
+        "label": "Operating Range  ",
+        "value": "20km"
+      },
+      {
+        "label": "Dirty Water Tank Capacity  ",
+        "value": "110L"
+      },
+      {
+        "label": "Clean Water Tank Capacity  ",
+        "value": "50L"
+      },
+      {
+        "label": "Cleaning Width  ",
+        "value": "1400mm"
       }
     ]
   },
@@ -3561,6 +3742,185 @@
     ]
   },
   {
+    "introduction_id": "Robot Pemadam Kebakaran (Penyemprotan Busa) adalah perangkat yang dirancang khusus untuk tugas pemadaman kebakaran. Perangkat ini terutama digunakan di area berbahaya seperti lokasi petrokimia, tangki minyak, gudang besar, dan bangunan di mana suhu tinggi, radiasi panas yang intens, dan potensi keruntuhan menyulitkan akses truk pemadam kebakaran dan personel. Dengan menggunakan robot busa pemadam kebakaran, korban jiwa personel dapat dihindari, dan pemadaman serta pendinginan yang efektif dapat tercapai.",
+    "product_id": "c28240a9-c3d8-4330-9c1e-b295cec00e3e",
+    "features_en": [
+      "Features a self-developed wheel chassis with superior performance",
+      "Utilizes a 10.1-inch screen wireless remote control",
+      "with a wireless control visibility distance of up to 1 kilometer",
+      "Uses an electrically controlled dual-purpose water/foam cannon with a water flow rate of 40 L/s and afoam flow rate of 96",
+      "000 L/min",
+      "enhancing firefighting efficiency",
+      "Includes a water mist cooling system for temperature reduction",
+      "enhancing its effectiveness inhigh-temperature scenarios",
+      "Comes with a high-capacity lithium battery",
+      "offering up to 3.5 hours of continuous operation",
+      "Features a highly integrated handheld wireless remote control with a display that provides real-timeinformation on temperature",
+      "battery level",
+      "toxic gas concentrations",
+      "and other robot status data",
+      "Eauipped with an ultrasonic radar obstacle avoidance system",
+      "automatically detecting obstacles andhalting movement when they are less than 50cm away",
+      ""
+    ],
+    "description_en": "Fire Fighting Robot (Foam Spraying) is a device specifically designed for firefighting tasks. It is primarily used in hazardous areas such as petrochemical sites, oil tank farms, large warehouses, and buildings where high temperatures, intense heat radiation, and potential collapses make it difficult for fire trucks and personnel to access. By using the firefighting foam robot, personnel casualties can be avoided, and effective firefighting and cooling can be achieved.",
+    "introduction_en": "Fire Fighting Robot (Foam Spraying) is a device specifically designed for firefighting tasks. It is primarily used in hazardous areas such as petrochemical sites, oil tank farms, large warehouses, and buildings where high temperatures, intense heat radiation, and potential collapses make it difficult for fire trucks and personnel to access. By using the firefighting foam robot, personnel casualties can be avoided, and effective firefighting and cooling can be achieved.",
+    "parameter_id": [
+      {
+        "label": "Tegangan Baterai  ",
+        "value": "DC 48V"
+      },
+      {
+        "label": "Kecepatan Maksimum  ",
+        "value": "1,8 m/dtk"
+      },
+      {
+        "label": "Otonomi  ",
+        "value": "≥3,5 jam"
+      },
+      {
+        "label": "Kapasitas Baterai  ",
+        "value": "200Ah"
+      },
+      {
+        "label": "Waktu Pengisian Daya  ",
+        "value": "≤8 jam"
+      },
+      {
+        "label": "Peringkat IP ",
+        "value": " ≤IP66"
+      },
+      {
+        "label": "Jarak Bebas ke Tanah  ",
+        "value": "165 mm"
+      },
+      {
+        "label": "Peringkat IECEx  ",
+        "value": "Ex db eb mb IIB T4 Gb"
+      },
+      {
+        "label": "Deteksi Gas  ",
+        "value": "EX, CO, O2, H2S, SO2, NH3, HCI, NO2 (Dapat Disesuaikan)"
+      },
+      {
+        "label": "Mode Kontrol  ",
+        "value": "Layar 10,1 Inci dengan Remote Kontrol Nirkabel"
+      },
+      {
+        "label": "Laju Aliran Air  ",
+        "value": "40 L/dtk"
+      },
+      {
+        "label": "Laju Aliran Busa  ",
+        "value": "96.000 L/mnt"
+      },
+      {
+        "label": "Jangkauan Semprot Busa  ",
+        "value": "≥45 m"
+      },
+      {
+        "label": "Konsumsi Busa  ",
+        "value": "1,8 L/dtk"
+      },
+      {
+        "label": "Berat  ",
+        "value": "≤560 kg"
+      },
+      {
+        "label": "Produk Ukuran  ",
+        "value": "1690*1035*1245mm"
+      }
+    ],
+    "id": "898c7c9f-5690-45e2-bcd8-712c90d3f948",
+    "features_id": [
+      "Dilengkapi sasis roda yang dikembangkan sendiri dengan performa superior",
+      "Menggunakan remote control nirkabel layar 10",
+      "1 inci",
+      "dengan jarak pandang kontrol nirkabel hingga 1 kilometer",
+      "Menggunakan meriam air/busa serbaguna yang dikontrol secara elektrik dengan laju aliran air 40 L/dtk dan laju aliran busa 96.000 L/mnt",
+      "meningkatkan efisiensi pemadaman kebakaran",
+      "Dilengkapi sistem pendingin kabut air untuk menurunkan suhu",
+      "meningkatkan efektivitasnya dalam skenario suhu tinggi",
+      "Dilengkapi baterai litium berkapasitas tinggi",
+      "menawarkan hingga 3",
+      "5 jam pengoperasian terus menerus",
+      "Dilengkapi remote control nirkabel genggam yang sangat terintegrasi dengan layar yang memberikan informasi waktu nyata tentang suhu",
+      "level baterai",
+      "konsentrasi gas beracun",
+      "dan data status robot lainnya",
+      "Dilengkapi dengan sistem penghindaran rintangan radar ultrasonik",
+      "yang secara otomatis mendeteksi rintangan dan menghentikan gerakan ketika jaraknya kurang dari 50 cm",
+      ""
+    ],
+    "description_id": "Robot Pemadam Kebakaran (Penyemprotan Busa) adalah perangkat yang dirancang khusus untuk tugas pemadaman kebakaran. Perangkat ini terutama digunakan di area berbahaya seperti lokasi petrokimia, tangki minyak, gudang besar, dan bangunan di mana suhu tinggi, radiasi panas yang intens, dan potensi keruntuhan menyulitkan akses truk pemadam kebakaran dan personel. Dengan menggunakan robot busa pemadam kebakaran, korban jiwa personel dapat dihindari, dan pemadaman serta pendinginan yang efektif dapat tercapai.",
+    "parameter_en": [
+      {
+        "label": "Battery Voltage  ",
+        "value": "DC 48V"
+      },
+      {
+        "label": "Maximum Speed  ",
+        "value": "1.8m/s"
+      },
+      {
+        "label": "Autonomy ",
+        "value": " ≥3.5h"
+      },
+      {
+        "label": "Battery Capacity  ",
+        "value": "200Ah"
+      },
+      {
+        "label": "Charging Time  ",
+        "value": "≤8h"
+      },
+      {
+        "label": "IP Rating ",
+        "value": " ≤IP66"
+      },
+      {
+        "label": "Ground Clearance  ",
+        "value": "165mm"
+      },
+      {
+        "label": "IECEx Rating  ",
+        "value": "Ex db eb mb IIB T4 Gb"
+      },
+      {
+        "label": "Gas Detection ",
+        "value": " EX, CO, O2, H2S, SO2, NH3, HCI, NO2 (Customizable)"
+      },
+      {
+        "label": "Control Mode  ",
+        "value": "10.1-Inch Display with Wireless Remote Control"
+      },
+      {
+        "label": "Water Flow Rate  ",
+        "value": "40L/s"
+      },
+      {
+        "label": "Foam Flow Rate  ",
+        "value": "96,000L/min"
+      },
+      {
+        "label": "Foam Spray Range  ",
+        "value": "≥45m"
+      },
+      {
+        "label": "Foam Consumption  ",
+        "value": "1.8L/s"
+      },
+      {
+        "label": "Weight ",
+        "value": " ≤560kg"
+      },
+      {
+        "label": "Product Size  ",
+        "value": "1690*1035*1245mm"
+      }
+    ]
+  },
+  {
     "id": "8c883a40-5d5c-436d-b6ee-36b5424317c2",
     "product_id": "7af3a9a8-a3e6-4a0f-8d48-5937a573b45c",
     "introduction_en": "This Multi-biometric Self-service Capture Device is purpose-built for border control, immigration processing, and identity verification. It consolidates document authentication, biometric capture, arrival card printing, fast-track registration, and entry/exit record retrieval into a single self-service platform.\nBy integrating multiple workflows into one streamlined process, the device reduces processing time, improves traveler throughput, and minimizes the need for manual assistance at checkpoints.\nEquipped with an OCR document reader, facial recognition camera, high-resolution fingerprint sensor, curved HD touchscreen, and dual printing modules, the system supports a wide range of international and domestic identity documents.\nIts modular design and open architecture allow for seamless integration with border management systems and future service extensions, making it ideal for use in airports, landports, immigration halls, and public service locations.",
@@ -3772,6 +4132,118 @@
       {
         "label": "Ukuran  ",
         "value": "P*L*T=243,2*210,2*286,6mm"
+      }
+    ]
+  },
+  {
+    "introduction_id": "Terminal Analisis Maxvision AI memanfaatkan algoritma berbasis pembelajaran mendalam untuk menganalisis dan menginterpretasi citra keamanan sinar-X secara otomatis. Sistem ini dapat mengidentifikasi lebih dari seratus kategori barang terlarang, termasuk bahan korosif, bahan peledak, zat infeksius, bahan yang mudah terbakar spontan, zat padat dan cair yang mudah terbakar, zat yang bereaksi dengan air, peroksida organik, oksidator, zat beracun, gas beracun, dan barang selundupan seperti publikasi terlarang, media bajakan, dan barang bermerek palsu (deteksi barang tertentu mungkin memerlukan konfigurasi perangkat keras khusus). Sistem ini menawarkan akurasi tinggi, stabilitas operasional, pemrosesan data cerdas, dan kemampuan analitik yang canggih—memungkinkan deteksi ancaman yang efisien dan andal dalam lingkungan penyaringan keamanan modern.",
+    "product_id": "737a3f1b-51d7-445f-9aa9-ab5ea3168c47",
+    "features_en": [
+      "Streamlined Security Inspection",
+      "Intelligent and Trend-Driven Management",
+      "Digitalized Monitoring and Alarm Systems",
+      "Modular and Network-Enabled Devices"
+    ],
+    "description_en": "The Maxvision Al Analysis Terminal leverages deep learning-based algorithms to automatically analyze and interpret X-ray security images. It can identify over a hundred categories of prohibited items, including corrosives, explosives, infectious substances, spontaneously combustible materials, flammable solids and liquids, water-reactive substances, organic peroxides, oxidizers, toxic substances, poisonous gases, and contraband such as banned publications, pirated media, and counterfeit branded goods (detection of certain items may require specific hardware configurations). The system offers high accuracy, operational stability, intelligent data processing, and powerful analytics capabilities-enabling efficient and reliable threat detection in modern security screening environments.",
+    "introduction_en": "The Maxvision Al Analysis Terminal leverages deep learning-based algorithms to automatically analyze and interpret X-ray security images. It can identify over a hundred categories of prohibited items, including corrosives, explosives, infectious substances, spontaneously combustible materials, flammable solids and liquids, water-reactive substances, organic peroxides, oxidizers, toxic substances, poisonous gases, and contraband such as banned publications, pirated media, and counterfeit branded goods (detection of certain items may require specific hardware configurations). The system offers high accuracy, operational stability, intelligent data processing, and powerful analytics capabilities-enabling efficient and reliable threat detection in modern security screening environments.",
+    "parameter_id": [
+      {
+        "label": "Saluran Analisis Cerdas ",
+        "value": " 2 saluran"
+      },
+      {
+        "label": "Waktu Interpretasi Gambar  ",
+        "value": "< 500 ms per gambar"
+      },
+      {
+        "label": "Metode Pengenalan ",
+        "value": " Kotak pembatas + hamparan teks"
+      },
+      {
+        "label": "Jumlah Perangkat yang Didukung  ",
+        "value": "1-2 pemindai keamanan sinar-X"
+      },
+      {
+        "label": "Mode Tampilan  ",
+        "value": "Tampilan video satu saluran atau dua saluran"
+      },
+      {
+        "label": "Tegangan Operasional  ",
+        "value": "DC 12V±10%"
+      },
+      {
+        "label": "Daya Terukur  ",
+        "value": "<20W"
+      },
+      {
+        "label": "Suhu Operasional  ",
+        "value": "-40°C~+70°C"
+      },
+      {
+        "label": "Kelembapan Operasional  ",
+        "value": "10%~90%RH"
+      },
+      {
+        "label": "Berat  ",
+        "value": "0,7 kg"
+      },
+      {
+        "label": "Dimensi  ",
+        "value": "154x92x47 mm"
+      }
+    ],
+    "id": "8ef9be9f-340a-4028-87c6-1849f13cff17",
+    "features_id": [
+      "Inspeksi Keamanan yang Disederhanakan",
+      "Manajemen Cerdas dan Berbasis Tren",
+      "Sistem Pemantauan dan Alarm Digital",
+      "Perangkat Modular dan Berbasis Jaringan"
+    ],
+    "description_id": "Terminal Analisis Maxvision AI memanfaatkan algoritma berbasis pembelajaran mendalam untuk menganalisis dan menginterpretasi citra keamanan sinar-X secara otomatis. Sistem ini dapat mengidentifikasi lebih dari seratus kategori barang terlarang, termasuk bahan korosif, bahan peledak, zat infeksius, bahan yang mudah terbakar spontan, zat padat dan cair yang mudah terbakar, zat yang bereaksi dengan air, peroksida organik, oksidator, zat beracun, gas beracun, dan barang selundupan seperti publikasi terlarang, media bajakan, dan barang bermerek palsu (deteksi barang tertentu mungkin memerlukan konfigurasi perangkat keras khusus). Sistem ini menawarkan akurasi tinggi, stabilitas operasional, pemrosesan data cerdas, dan kemampuan analitik yang canggih—memungkinkan deteksi ancaman yang efisien dan andal dalam lingkungan penyaringan keamanan modern.",
+    "parameter_en": [
+      {
+        "label": "Intelligent Analysis Channels ",
+        "value": " 2 channels"
+      },
+      {
+        "label": "Image Interpretation Time  ",
+        "value": "< 500ms per image"
+      },
+      {
+        "label": "Recognition Method  ",
+        "value": "Bounding box + text overlay"
+      },
+      {
+        "label": "Supported Device Quantity  ",
+        "value": "1-2 X-ray security scanners"
+      },
+      {
+        "label": "Display Mode  ",
+        "value": "Single-channel or dual-channel video display"
+      },
+      {
+        "label": "Operating Voltage  ",
+        "value": "DC 12V±10%"
+      },
+      {
+        "label": "Rated Power  ",
+        "value": "<20W"
+      },
+      {
+        "label": "Operating Temperature  ",
+        "value": "-40°C~+70°C"
+      },
+      {
+        "label": "Operating Humidity  ",
+        "value": "10%~90%RH"
+      },
+      {
+        "label": "Weight  ",
+        "value": "0.7kg"
+      },
+      {
+        "label": "Dimensions  ",
+        "value": "154x92x47mm"
       }
     ]
   },
@@ -4857,6 +5329,108 @@
     ]
   },
   {
+    "introduction_id": "Robot Pembersih Cerdas Dalam Ruangan ini mengintegrasikan fungsi menyapu, menggosok, menyedot debu, dan mengepel debu dalam satu unit. Didukung oleh fusi sensor canggih, pembelajaran mendalam, navigasi otonom, dan teknologi kendali gerak, robot ini dilengkapi sistem pembersihan cerdas yang mampu membersihkan lantai secara otomatis, mengumpulkan sampah, mengisi ulang dan menguras air secara otomatis, serta mengisi daya sendiri. Dirancang untuk beroperasi secara efisien di lingkungan dalam ruangan yang kompleks, robot ini memberikan layanan pembersihan cerdas 24 jam yang secara signifikan meningkatkan efisiensi operasional dan mengurangi biaya tenaga kerja. Ideal untuk digunakan di gedung perkantoran, hotel, pusat perbelanjaan, dan pusat transportasi.",
+    "product_id": "6dae28eb-938e-4d17-9143-302c24024757",
+    "features_en": [
+      "All-in-one functionality",
+      "Powerful Cleaning Performance",
+      "High-efficiency Cleaning",
+      "Extended Battery Life",
+      "Excellent Maneuverability",
+      "Enhanced Safety",
+      "Al-powered",
+      "Fully Autonomous Operation",
+      "IoT-enabled Smart Connectivity",
+      "Multi-terminal Scheduling",
+      "Digitalized O&M"
+    ],
+    "description_en": "The Indoor Intelligent Cleaning Robot integrates sweeping, scrubbing, vacuuming, and dust-mopping into a single unit. Powered by advanced sensor fusion, deep learning, autonomous navigation, and motion control technologies, it features a smart cleaning system capable of autonomous floor cleaning, waste collection, auto water refill and drainage, and self-charging. Designed to operate efficiently in complex indoor environments, it delivers intelligent, around-the-clock cleaning services that significantly improve operational efficiency and reduce labor costs. Ideal for use in office buildings, hotels, shopping malls, and transportation hubs.",
+    "introduction_en": "The Indoor Intelligent Cleaning Robot integrates sweeping, scrubbing, vacuuming, and dust-mopping into a single unit. Powered by advanced sensor fusion, deep learning, autonomous navigation, and motion control technologies, it features a smart cleaning system capable of autonomous floor cleaning, waste collection, auto water refill and drainage, and self-charging. Designed to operate efficiently in complex indoor environments, it delivers intelligent, around-the-clock cleaning services that significantly improve operational efficiency and reduce labor costs. Ideal for use in office buildings, hotels, shopping malls, and transportation hubs.",
+    "parameter_id": [
+      {
+        "label": "Efisiensi Pembersihan  ",
+        "value": "1500m3/jam"
+      },
+      {
+        "label": "Efisiensi Pembersihan  ",
+        "value": "4 jam"
+      },
+      {
+        "label": "Kapasitas Tangki Air Kotor  ",
+        "value": "30L"
+      },
+      {
+        "label": "Kapasitas Tangki Air Bersih  ",
+        "value": "28L"
+      },
+      {
+        "label": "Lebar Pembersihan ",
+        "value": " 650 mm"
+      },
+      {
+        "label": "Deteksi Rintangan  ",
+        "value": "360°"
+      },
+      {
+        "label": "Ketinggian Panjat Rintangan (Dinamis)  ",
+        "value": "20 mm"
+      },
+      {
+        "label": "Jenis Lantai yang Berlaku ",
+        "value": " Lantai kayu, beton, ubin, granit, marmer, lantai vinil, resin epoksi"
+      }
+    ],
+    "id": "ab56649c-fc95-4e45-bdf6-99171cc047b5",
+    "features_id": [
+      "Fungsionalitas lengkap",
+      "Performa Pembersihan yang Kuat",
+      "Pembersihan dengan Efisiensi Tinggi",
+      "Daya Tahan Baterai yang Lebih Lama",
+      "Manuverabilitas yang Luar Biasa",
+      "Keamanan yang Ditingkatkan",
+      "Bertenaga AI",
+      "Operasi Sepenuhnya Otonom",
+      "Konektivitas Cerdas Berbasis IoT",
+      "Penjadwalan Multi-terminal",
+      "Operasi dan Pemeliharaan Digital"
+    ],
+    "description_id": "Robot Pembersih Cerdas Dalam Ruangan ini mengintegrasikan fungsi menyapu, menggosok, menyedot debu, dan mengepel debu dalam satu unit. Didukung oleh fusi sensor canggih, pembelajaran mendalam, navigasi otonom, dan teknologi kendali gerak, robot ini dilengkapi sistem pembersihan cerdas yang mampu membersihkan lantai secara otomatis, mengumpulkan sampah, mengisi ulang dan menguras air secara otomatis, serta mengisi daya sendiri. Dirancang untuk beroperasi secara efisien di lingkungan dalam ruangan yang kompleks, robot ini memberikan layanan pembersihan cerdas 24 jam yang secara signifikan meningkatkan efisiensi operasional dan mengurangi biaya tenaga kerja. Ideal untuk digunakan di gedung perkantoran, hotel, pusat perbelanjaan, dan pusat transportasi.",
+    "parameter_en": [
+      {
+        "label": "Cleaning Efficiency  ",
+        "value": "1500m/h"
+      },
+      {
+        "label": "Cleaning Efficiency  ",
+        "value": "4h"
+      },
+      {
+        "label": "Dirty Water Tank Capacity  ",
+        "value": "30L"
+      },
+      {
+        "label": "Clean Water Tank Capacity  ",
+        "value": "28L"
+      },
+      {
+        "label": "Cleaning Width ",
+        "value": " 650mm"
+      },
+      {
+        "label": "Obstacle Detection  ",
+        "value": "360°"
+      },
+      {
+        "label": "Obstacle-Climbing Height (Dynamic)  ",
+        "value": "20mm"
+      },
+      {
+        "label": "Applicable Floor Types  ",
+        "value": "Wood flooring, concrete, tile, granite, marble, vinyl flooring, epoxy resin"
+      }
+    ]
+  },
+  {
     "introduction_id": "Dikembangkan secara independen oleh Maxvision, Mesin Sinar-X Bagasi Tercatat ini merupakan generasi baru teknologi pemindaian energi ganda dan tampilan ganda yang dirancang untuk lingkungan dengan keamanan tinggi. Dilengkapi dengan dua sumber sinar-X dan susunan detektor independen, sistem ini menangkap gambar tampak bawah dan samping secara bersamaan dan menampilkannya secara real-time—sangat meningkatkan deteksi barang tersembunyi atau tumpang tindih. Dirancang khusus untuk pemeriksaan bagasi berukuran besar dan tidak beraturan, mesin ini ideal untuk digunakan di bea cukai, pos pemeriksaan perbatasan, bandara, stasiun kereta api, fasilitas pemerintah, dan tempat umum yang besar. Sistem ini menggabungkan fungsionalitas khusus aplikasi dengan desain industri modern, memberikan pengalaman yang ramah pengguna dan kinerja yang sangat andal.",
     "product_id": "5ddee792-f4b8-4b54-86aa-42338e371b68",
     "features_en": [
@@ -5800,6 +6374,68 @@
         "label": "Ukuran",
         "value": "Papan Utama: 40 mm*40 mm*6,5 mm Modul: 28,0 mm*10,0 mm*14,0 mm"
       }
+    ]
+  },
+  {
+    "id": "ce84981b-3a09-4c97-a3a2-5d055da9d248",
+    "product_id": "07d81923-0299-4eb2-b093-38f43884e4aa",
+    "introduction_en": "Personnel Behavior Analysis Algorithms leverage deep learning and computer vision technologies to intelligently identify and analyze specific human behaviors. These algorithms provide real-time monitoring of abnormal behaviors in environments such as public spaces, commercial areas, and transportation hubs, enabling rapid response and security alerts. By accurately identifying behaviors such as loitering, boundary intrusion, abandoned items, crowd gathering, running, falling, fighting, and climbing, these algorithms enhance security and risk prevention capabilities. They are widely used in security surveillance, smart buildings, and public safety applications.",
+    "description_en": "Personnel Behavior Analysis Algorithms leverage deep learning and computer vision technologies to intelligently identify and analyze specific human behaviors. These algorithms provide real-time monitoring of abnormal behaviors in environments such as public spaces, commercial areas, and transportation hubs, enabling rapid response and security alerts. By accurately identifying behaviors such as loitering, boundary intrusion, abandoned items, crowd gathering, running, falling, fighting, and climbing, these algorithms enhance security and risk prevention capabilities. They are widely used in security surveillance, smart buildings, and public safety applications.",
+    "introduction_id": "Algoritma Analisis Perilaku Personel memanfaatkan teknologi pembelajaran mendalam dan visi komputer untuk mengidentifikasi dan menganalisis perilaku manusia tertentu secara cerdas. Algoritma ini menyediakan pemantauan real-time terhadap perilaku abnormal di lingkungan seperti ruang publik, area komersial, dan pusat transportasi, yang memungkinkan respons cepat dan peringatan keamanan. Dengan mengidentifikasi perilaku seperti berkeliaran, memasuki batas wilayah, barang terbengkalai, berkumpul di kerumunan, berlari, jatuh, berkelahi, dan memanjat secara akurat, algoritma ini meningkatkan kemampuan keamanan dan pencegahan risiko. Algoritma ini banyak digunakan dalam pengawasan keamanan, gedung pintar, dan aplikasi keselamatan publik.",
+    "description_id": "Algoritma Analisis Perilaku Personel memanfaatkan teknologi pembelajaran mendalam dan visi komputer untuk mengidentifikasi dan menganalisis perilaku manusia tertentu secara cerdas. Algoritma ini menyediakan pemantauan real-time terhadap perilaku abnormal di lingkungan seperti ruang publik, area komersial, dan pusat transportasi, yang memungkinkan respons cepat dan peringatan keamanan. Dengan mengidentifikasi perilaku seperti berkeliaran, memasuki batas wilayah, barang terbengkalai, berkumpul di kerumunan, berlari, jatuh, berkelahi, dan memanjat secara akurat, algoritma ini meningkatkan kemampuan keamanan dan pencegahan risiko. Algoritma ini banyak digunakan dalam pengawasan keamanan, gedung pintar, dan aplikasi keselamatan publik.",
+    "features_en": [
+      "Efficient Behavior Recognition",
+      "Intelligent Anomaly Detection",
+      "Multi-Scenario Adaptability",
+      "Real-Time Analysis and Early Warning",
+      "Flexible Deployment and Scalability"
+    ],
+    "features_id": [
+      "Pengenalan Perilaku yang Efisien",
+      "Deteksi Anomali Cerdas",
+      "Adaptasi Multi-Skenario",
+      "Analisis Real-Time dan Peringatan Dini",
+      "Penerapan dan Skalabilitas yang Fleksibel"
+    ]
+  },
+  {
+    "id": "d72579e0-49c6-481e-9391-eebe7c6feade",
+    "product_id": "475dcd8e-2db7-4a71-b18e-817be0174382",
+    "introduction_en": "Powered by deep learning and video analytics, the Traffic Incident Detection Algorithm suite accurately identifies a wide range of abnormal driving behaviors and risk events-including illegal parking, wrong-way driving, congestion, fatigue driving, pedestrian or animal intrusion, object dropping, emergency lane occupation, and lane departure. The system also incorporates intelligent driver attribute recognition, enabling comprehensive situational awareness of traffic participants. Designed for complex environments such as urban roads, highways, and transportation hubs, it enhances traffic management with greater automation, precision, and responsiveness.",
+    "description_en": "Powered by deep learning and video analytics, the Traffic Incident Detection Algorithm suite accurately identifies a wide range of abnormal driving behaviors and risk events-including illegal parking, wrong-way driving, congestion, fatigue driving, pedestrian or animal intrusion, object dropping, emergency lane occupation, and lane departure. The system also incorporates intelligent driver attribute recognition, enabling comprehensive situational awareness of traffic participants. Designed for complex environments such as urban roads, highways, and transportation hubs, it enhances traffic management with greater automation, precision, and responsiveness.",
+    "introduction_id": "Didukung oleh pembelajaran mendalam dan analitik video, rangkaian Algoritma Deteksi Insiden Lalu Lintas secara akurat mengidentifikasi berbagai perilaku mengemudi abnormal dan peristiwa berisiko—termasuk parkir ilegal, mengemudi di jalur yang salah, kemacetan, mengemudi karena kelelahan, gangguan pejalan kaki atau hewan, menjatuhkan benda, penggunaan jalur darurat, dan keluar jalur. Sistem ini juga menggabungkan pengenalan atribut pengemudi yang cerdas, yang memungkinkan kesadaran situasional yang komprehensif terhadap peserta lalu lintas. Dirancang untuk lingkungan kompleks seperti jalan perkotaan, jalan tol, dan pusat transportasi, sistem ini meningkatkan manajemen lalu lintas dengan otomatisasi, presisi, dan respons yang lebih baik.",
+    "description_id": "Didukung oleh pembelajaran mendalam dan analitik video, rangkaian Algoritma Deteksi Insiden Lalu Lintas secara akurat mengidentifikasi berbagai perilaku mengemudi abnormal dan peristiwa berisiko—termasuk parkir ilegal, mengemudi di jalur yang salah, kemacetan, mengemudi karena kelelahan, gangguan pejalan kaki atau hewan, menjatuhkan benda, penggunaan jalur darurat, dan keluar jalur. Sistem ini juga menggabungkan pengenalan atribut pengemudi yang cerdas, yang memungkinkan kesadaran situasional yang komprehensif terhadap peserta lalu lintas. Dirancang untuk lingkungan kompleks seperti jalan perkotaan, jalan tol, dan pusat transportasi, sistem ini meningkatkan manajemen lalu lintas dengan otomatisasi, presisi, dan respons yang lebih baik.",
+    "features_en": [
+      "Detection of Diverse Traffic Violations and Anomalies",
+      "Recognition of High-risk Events",
+      "Intelligent Driver Attribute Analysis",
+      "Seamless Integration"
+    ],
+    "features_id": [
+      "Deteksi Berbagai Pelanggaran dan Anomali Lalu Lintas",
+      "Pengenalan Peristiwa Berisiko Tinggi",
+      "Analisis Atribut Pengemudi yang Cerdas",
+      "Integrasi yang Mulus"
+    ]
+  },
+  {
+    "id": "d9ef0344-5386-4d66-bba9-65cc4f363e37",
+    "product_id": "ce9a19e4-9e60-4988-925a-220271e774dd",
+    "introduction_en": "Personnel Recognition Algorithms combine biometric recognition technology and data analysis methods to accurately identify and analyze individuals' identities, behaviors, and crowd density. By monitoring real-time biometric features, behavioral patterns, and movement, these algorithms are widely applied in security, public safety, and smart city sectors, enhancing security management, personnel flow monitoring, and emergency response capabilities.",
+    "description_en": "Personnel Recognition Algorithms combine biometric recognition technology and data analysis methods to accurately identify and analyze individuals' identities, behaviors, and crowd density. By monitoring real-time biometric features, behavioral patterns, and movement, these algorithms are widely applied in security, public safety, and smart city sectors, enhancing security management, personnel flow monitoring, and emergency response capabilities.",
+    "introduction_id": "Algoritma Pengenalan Personel menggabungkan teknologi pengenalan biometrik dan metode analisis data untuk mengidentifikasi dan menganalisis identitas, perilaku, dan kepadatan kerumunan individu secara akurat. Dengan memantau fitur biometrik, pola perilaku, dan pergerakan secara real-time, algoritma ini banyak digunakan di sektor keamanan, keselamatan publik, dan kota pintar, meningkatkan manajemen keamanan, pemantauan arus personel, dan kemampuan tanggap darurat.",
+    "description_id": "Algoritma Pengenalan Personel menggabungkan teknologi pengenalan biometrik dan metode analisis data untuk mengidentifikasi dan menganalisis identitas, perilaku, dan kepadatan kerumunan individu secara akurat. Dengan memantau fitur biometrik, pola perilaku, dan pergerakan secara real-time, algoritma ini banyak digunakan di sektor keamanan, keselamatan publik, dan kota pintar, meningkatkan manajemen keamanan, pemantauan arus personel, dan kemampuan tanggap darurat.",
+    "features_en": [
+      "Precise Recognition and Analysis",
+      "Real-Time Monitoring and Alerts",
+      "Versatile Application",
+      "Enhanced Security and Management Efficiency"
+    ],
+    "features_id": [
+      "Pengenalan dan Analisis yang Akurat",
+      "Pemantauan dan Peringatan Real-Time",
+      "Aplikasi Serbaguna",
+      "Peningkatan Keamanan dan Efisiensi Manajemen"
     ]
   },
   {
@@ -7005,6 +7641,30 @@
     ]
   },
   {
+    "id": "ee627caf-9d9c-423b-8ac8-1b388d07c443",
+    "product_id": "596364e0-bc3d-4c08-afe7-dce2c08d8d5c",
+    "introduction_en": "The Vehicle Recognition and Detection Algorithms class encompasses a series of advanced intelligent algorithms based on deep learning, computer vision, and image processing technologies. These algorithms are widely applied in fields such as traffic management, logistics monitoring, and intelligent security. They enable the automated identification and analysis of vehicles and related identifiers, covering functionalities such as license plate recognition, vehicle attribute identification, traffic flow analysis, and parking status detection. Capable of efficiently and accurately processing complex image and video data in various environmental conditions, these algorithms significantly enhance automation and intelligent decision-making across industries like traffic management, logistics, and security.",
+    "description_en": "The Vehicle Recognition and Detection Algorithms class encompasses a series of advanced intelligent algorithms based on deep learning, computer vision, and image processing technologies. These algorithms are widely applied in fields such as traffic management, logistics monitoring, and intelligent security. They enable the automated identification and analysis of vehicles and related identifiers, covering functionalities such as license plate recognition, vehicle attribute identification, traffic flow analysis, and parking status detection. Capable of efficiently and accurately processing complex image and video data in various environmental conditions, these algorithms significantly enhance automation and intelligent decision-making across industries like traffic management, logistics, and security.",
+    "introduction_id": "Kelas Algoritma Pengenalan dan Deteksi Kendaraan mencakup serangkaian algoritma cerdas canggih berbasis pembelajaran mendalam, visi komputer, dan teknologi pemrosesan gambar. Algoritma ini banyak digunakan di berbagai bidang seperti manajemen lalu lintas, pemantauan logistik, dan keamanan cerdas. Algoritma ini memungkinkan identifikasi dan analisis otomatis kendaraan dan pengenal terkait, yang mencakup fungsi-fungsi seperti pengenalan plat nomor, identifikasi atribut kendaraan, analisis arus lalu lintas, dan deteksi status parkir. Mampu memproses data gambar dan video kompleks secara efisien dan akurat dalam berbagai kondisi lingkungan, algoritma ini secara signifikan meningkatkan otomatisasi dan pengambilan keputusan cerdas di berbagai industri seperti manajemen lalu lintas, logistik, dan keamanan.",
+    "description_id": "Kelas Algoritma Pengenalan dan Deteksi Kendaraan mencakup serangkaian algoritma cerdas canggih berbasis pembelajaran mendalam, visi komputer, dan teknologi pemrosesan gambar. Algoritma ini banyak digunakan di berbagai bidang seperti manajemen lalu lintas, pemantauan logistik, dan keamanan cerdas. Algoritma ini memungkinkan identifikasi dan analisis otomatis kendaraan dan pengenal terkait, yang mencakup fungsi-fungsi seperti pengenalan plat nomor, identifikasi atribut kendaraan, analisis arus lalu lintas, dan deteksi status parkir. Mampu memproses data gambar dan video kompleks secara efisien dan akurat dalam berbagai kondisi lingkungan, algoritma ini secara signifikan meningkatkan otomatisasi dan pengambilan keputusan cerdas di berbagai industri seperti manajemen lalu lintas, logistik, dan keamanan.",
+    "features_en": [
+      "High Accuracy",
+      "Real-time Performance",
+      "Versatility Across Scenarios",
+      "Intelligent Data Analysis",
+      "Cross-Industry Applications",
+      "High Scalability"
+    ],
+    "features_id": [
+      "Akurasi Tinggi",
+      "Performa Real-Time",
+      "Fleksibilitas di Berbagai Skenario",
+      "Analisis Data Cerdas",
+      "Aplikasi Lintas Industri",
+      "Skalabilitas Tinggi"
+    ]
+  },
+  {
     "introduction_id": "Terminal Genggam ECTS adalah perangkat portabel yang digunakan untuk pelacakan proses pengangkutan kargo secara real-time. Dengan mengintegrasikan pemosisian rangkap tiga GPS+BD+GLONASS, sensor, dan teknologi komunikasi nirkabel, perangkat ini dapat memantau posisi kendaraan, status mengemudi, lintasan historis, dan status penyegelan/pembukaan segel kunci dari jarak jauh secara real-time, sehingga meningkatkan transparansi pengangkutan barang selama transit.",
     "product_id": "732f0874-98e0-4e83-969f-1a740b4d31e4",
     "features_en": [
@@ -7631,6 +8291,97 @@
       {
         "label": "Size  ",
         "value": "Overall size: 520mmx205mmx161mmPackaging size: 590mmx325mmx280mm"
+      }
+    ]
+  },
+  {
+    "introduction_id": "Maxvision Image Retrieval Server menghadirkan layanan analisis gambar berbasis AI melalui dua mode fleksibel: antarmuka pengambilan visual dan API algoritma yang berorientasi pengembang.\nAntarmuka visual memberikan pengalaman pengguna yang intuitif untuk tugas-tugas penting seperti deteksi objek, ekstraksi fitur, dan pencocokan kesamaan.\nAPI algoritma menawarkan rangkaian kemampuan yang lebih komprehensif, termasuk deteksi objek, pengenalan atribut, ekstraksi fitur, pengindeksan gambar, serta perbandingan 1:1 dan 1:N, yang memastikan akurasi algoritmik tinggi sekaligus mendukung permintaan serentak berskala besar.\nDibangun di atas arsitektur terdistribusi berbasis layanan mikro, server ini dirancang untuk penerapan mandiri maupun skalabel. Server ini memaksimalkan efisiensi komputasi untuk menghadirkan analisis aliran gambar pengawasan yang cepat, akurat, dan stabil—menjadikannya solusi ideal untuk lingkungan kompleks seperti kawasan industri, pusat ritel, bandara, dan fasilitas kontrol perbatasan yang membutuhkan pengenalan dan pencocokan visual cerdas.",
+    "product_id": "e11df703-2c28-4759-9ba4-9114aebb528b",
+    "features_en": [
+      "Compatible with Mainstream Hardware and Software",
+      "Multiple Al Acceleration Options",
+      "Broad Model Compatibility",
+      "High-Performance",
+      "High-Accuracy Algorithms",
+      "Flexible Deployment Modes"
+    ],
+    "description_en": "The Maxvision Image Retrieval Server delivers Al-powered image analysis services through two flexible modes: a visual retrieval interface and a developer-oriented algorithm API.\nThe visual interface provides an intuitive user experience for essential tasks such as object detection, feature extraction, and similarity matching.\nThe algorithm API offers a more comprehensive suite of capabilities including object detection, attribute recognition, feature extraction, image indexing, as well as both 1:1 and 1:N comparison ensuring high algorithmic accuracy while supporting large-scale concurrent requests.\nBuilt on a microservices-based distributed architecture, the server is designed for both standalone and scalable deployments. It maximizes computing efficiency to deliver fast, accurate, and stable analysis of massive surveillance image streams-making it an ideal solution for complex environments such as industrial parks, retail hubs, airports, and border control facilities where intelligent visual recognition and matching are critical.",
+    "introduction_en": "The Maxvision Image Retrieval Server delivers Al-powered image analysis services through two flexible modes: a visual retrieval interface and a developer-oriented algorithm API.\nThe visual interface provides an intuitive user experience for essential tasks such as object detection, feature extraction, and similarity matching.\nThe algorithm API offers a more comprehensive suite of capabilities including object detection, attribute recognition, feature extraction, image indexing, as well as both 1:1 and 1:N comparison ensuring high algorithmic accuracy while supporting large-scale concurrent requests.\nBuilt on a microservices-based distributed architecture, the server is designed for both standalone and scalable deployments. It maximizes computing efficiency to deliver fast, accurate, and stable analysis of massive surveillance image streams-making it an ideal solution for complex environments such as industrial parks, retail hubs, airports, and border control facilities where intelligent visual recognition and matching are critical.",
+    "parameter_id": [
+      {
+        "label": "CPU  ",
+        "value": "≥16 inti @ 1,9 GHz"
+      },
+      {
+        "label": "Daya Pemrosesan Al  ",
+        "value": "≥ 176T (INT8)"
+      },
+      {
+        "label": "eMMC ",
+        "value": " ≥ 64 GB"
+      },
+      {
+        "label": "Memori  ",
+        "value": "≥ 48 GB"
+      },
+      {
+        "label": "Penyimpanan Kelas Perusahaan ",
+        "value": " ≥ 2 TB"
+      },
+      {
+        "label": "Antarmuka  ",
+        "value": "Minimal: 2 port fiber 10G SFP+ 4 USB 3.0 2 port Ethernet RJ45 1G 1 port serial RJ45 1 port VGA DB-15"
+      },
+      {
+        "label": "Catu Daya  ",
+        "value": "Modul daya internal dengan konfigurasi redundan 1+1"
+      },
+      {
+        "label": "Sistem Operasi  ",
+        "value": "OpenEuler Linux"
+      }
+    ],
+    "id": "fae8e0d9-8b60-46c4-b043-fa0e95e86390",
+    "features_id": [
+      "Kompatibel dengan Perangkat Keras dan Perangkat Lunak Utama",
+      "Berbagai Opsi Akselerasi AI",
+      "Kompatibilitas Model yang Luas",
+      "Algoritma Berkinerja Tinggi dan Akurasi Tinggi",
+      "Mode Penerapan yang Fleksibel"
+    ],
+    "description_id": "Maxvision Image Retrieval Server menghadirkan layanan analisis gambar berbasis AI melalui dua mode fleksibel: antarmuka pengambilan visual dan API algoritma yang berorientasi pengembang.\nAntarmuka visual memberikan pengalaman pengguna yang intuitif untuk tugas-tugas penting seperti deteksi objek, ekstraksi fitur, dan pencocokan kesamaan.\nAPI algoritma menawarkan rangkaian kemampuan yang lebih komprehensif, termasuk deteksi objek, pengenalan atribut, ekstraksi fitur, pengindeksan gambar, serta perbandingan 1:1 dan 1:N, yang memastikan akurasi algoritmik tinggi sekaligus mendukung permintaan serentak berskala besar.\nDibangun di atas arsitektur terdistribusi berbasis layanan mikro, server ini dirancang untuk penerapan mandiri maupun skalabel. Server ini memaksimalkan efisiensi komputasi untuk menghadirkan analisis aliran gambar pengawasan yang cepat, akurat, dan stabil—menjadikannya solusi ideal untuk lingkungan kompleks seperti kawasan industri, pusat ritel, bandara, dan fasilitas kontrol perbatasan yang membutuhkan pengenalan dan pencocokan visual cerdas.",
+    "parameter_en": [
+      {
+        "label": "CPU  ",
+        "value": "≥16 cores @ 1.9 GHz"
+      },
+      {
+        "label": "Al Processing Power  ",
+        "value": "≥ 176T (INT8)"
+      },
+      {
+        "label": "eMMC  ",
+        "value": "≥ 64GB"
+      },
+      {
+        "label": "Memory  ",
+        "value": "≥ 48GB"
+      },
+      {
+        "label": "Enterprise-grade Storage  ",
+        "value": "≥ 2TB"
+      },
+      {
+        "label": "Interfaces  ",
+        "value": "At least: 2 x 10G SFP+ fiber ports 4 x USB 3.0 2 x 1G RJ45 Ethernet ports 1 x RJ45 serial port 1 x DB-15 VGA port"
+      },
+      {
+        "label": "Power Supply  ",
+        "value": "Built-in power module with 1+1 redundant configuration"
+      },
+      {
+        "label": "Operating System  ",
+        "value": "OpenEuler Linux"
       }
     ]
   },
